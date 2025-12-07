@@ -1,4 +1,6 @@
 # Heart Disease Prediction Web App
+URL: https://heart-predict-a8cjkvygyrta3bkrdruhie.streamlit.app/
+
 An interactive **Streamlit-based machine learning application** that predicts the likelihood of heart disease using a trained **K-Nearest Neighbors (KNN)** classifier.  
 The model uses clinical health metrics, applies preprocessing, and outputs a binary prediction indicating whether the user is at risk.
 
